@@ -5,10 +5,14 @@ La soirée a été mouvementée la veille, sans doute trop arrosée pour ton pau
 Tu refermes alors la paupière pour chasser cette vision et ouvre l'autre œil à la place. Cette fois ci, tout ressemble à ta bonne vieille maison et tu te sens soulagé. Tu te redresses et te frotte les yeux avant de les ouvrir une bonne fois pour toute. Les deux environnement se superposent alors...
 
 > Possibilité de switch entre présent et futur
+> Présent : Mars 2023
+> Futur : Mars 2123
 
 # Énigme 1
 
-> Présent
+## Présent
+
+> 20°C
 
 Tu entends une voix à ton côté, elle provient d'une radio que tu as dû laisser allumer la veille. La voix dit tout une liste de choses :
 
@@ -20,5 +24,11 @@ Tu entends une voix à ton côté, elle provient d'une radio que tu as dû laiss
 - [“Il ne faut pas s’inquiéter du réchauffement actuel, car la planète en a connu d’autres”](https://meteofrance.com/actualites-et-dossiers/entretiens/quelles-sont-les-fake-news-les-plus-repandues-sur-le-climat)
 - [“Le mois dernier, il a fait ‘frais’ chez moi et on me parle de réchauffement climatique…”](https://meteofrance.com/actualites-et-dossiers/entretiens/quelles-sont-les-fake-news-les-plus-repandues-sur-le-climat)
 
-> Futur
+## Futur
+
+> Thermomètre 27°C
+
+Perd un degré à chaque bonne réponse.
+
+Quand iso présent et futur, lance la suite.
 

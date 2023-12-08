@@ -28,7 +28,12 @@ Tu entends une voix à ton côté, elle provient d'une radio que tu as dû laiss
 
 > Thermomètre 27°C
 
-Perd un degré à chaque bonne réponse.
+Perd un quart de degré à chaque bonne réponse.
 
-Quand iso présent et futur, lance la suite.
+Quand 25,15°C, lance la suite.
 
+# Suite
+
+> Présent
+
+Tu ressens un certain soulagement à la vue de ce nouveau thermomètre dans le "futur" (?). Cependant ce constat te laisse avec l'envi d'en savoir plus.

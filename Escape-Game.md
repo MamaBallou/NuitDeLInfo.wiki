@@ -30,7 +30,7 @@ Tu entends une voix à ton côté, elle provient d'une radio que tu as dû laiss
 
 Perd un quart de degré à chaque bonne réponse.
 
-Quand 25,15°C, lance la suite.
+Quand 25,25°C, lance la suite.
 
 # Suite
 
@@ -41,4 +41,14 @@ Tu ressens un certain soulagement à la vue de ce nouveau thermomètre dans le "
 ## Énigme 2
 
 Après un café matinal, tu cherches ton carton de [La Hulotte](https://www.lahulotte.fr/) et commence à feuilleter différents numéros décrivant des comportements animaux selon les conditions météorologiques, etc.
+
+|Animal|Température|
+|:--:|:--:|
+|Abeilles|10°C-38°C|
+|Corail|21°C-29°C (eau)|
+|Ours polaire|-40°C-25°C|
+
+Qui serait le premier à disparaitre ?, t'interroges tu.
+
+> Rep : Corail
 

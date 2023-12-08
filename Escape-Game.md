@@ -52,7 +52,7 @@ Après un café matinal, tu cherches ton carton de [La Hulotte](https://www.lahu
 
 Qui serait le premier à disparaitre ?, t'interroges tu.
 
-Rep : Corail
+> Rep : Corail
 
 # Énigme 3
 

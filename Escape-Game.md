@@ -37,3 +37,8 @@ Quand 25,15°C, lance la suite.
 > Présent
 
 Tu ressens un certain soulagement à la vue de ce nouveau thermomètre dans le "futur" (?). Cependant ce constat te laisse avec l'envi d'en savoir plus.
+
+## Énigme 2
+
+Après un café matinal, tu cherches ton carton de [La Hulotte](https://www.lahulotte.fr/) et commence à feuilleter différents numéros décrivant des comportements animaux selon les conditions météorologiques, etc.
+
